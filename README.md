@@ -62,6 +62,7 @@ Um espaço para pequenos experimentos com linguagens de programação, sistemas 
 | Lua | [hello.lua](lua/hello.lua) |
 | PHP | [hello.php](php/hello.php) |
 | Ruby | [hello.rb](ruby/hello.rb) |
+| Malbolge | [hello.mal](malbolge/hello.mal) |
 | Docker | [Dockerfile](docker/Dockerfile) |
 
 ## 🚀 Quick starts
